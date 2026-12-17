@@ -1,10 +1,8 @@
-import fastJsonPatch, { type Operation } from 'fast-json-patch';
+import { applyPatch, type Operation } from 'fast-json-patch';
 import type { Resume, Section } from '@/types/frontend/resume';
 import { pathOf } from './editableCanvas';
 import type { BatchKind, TargetedSelectionDiff } from './diffResume';
 import { parsePath } from './changeModel';
-
-const { applyPatch } = fastJsonPatch;
 
 type ResolvedResumePatch = {
   resume: Resume;
