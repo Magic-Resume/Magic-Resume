@@ -50,7 +50,7 @@
     "@types/lodash": "^4.17.23",
     "axios": "^1.18.0",
     "class-variance-authority": "^0.7.1",
-    "fast-json-patch": "^3.1.1",
+    "fast-json-patch": "^3.2.0",
     "framer-motion": "^12.17.0",
     "fs": "^0.0.1-security",
     "html2canvas": "^1.4.1",
